@@ -1,0 +1,24 @@
+# Private or machine-specific
+.claude/
+.env
+*.key
+*token*
+
+# Thesis work: kept on this PC only, until you decide to share it
+nids_models/
+
+# Data, checkpoints and results belong on Hugging Face, not GitHub
+data/
+checkpoints/
+*.npz
+*.parquet
+*.csv
+*.pt
+*.pth
+*.safetensors
+
+# Python and notebooks
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+__marimo__/
